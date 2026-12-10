@@ -3,6 +3,8 @@ import matplotlib.pyplot as plt
 input_values = [number for number in range(1,10)]
 squares= [number ** 2 for number in range(1,10)]
 
+plt.style.use("seaborn-v0_8-darkgrid")
+
 fig, ax = plt.subplots()
 ax.plot(input_values,squares, linewidth=3)
 
