@@ -1,9 +1,10 @@
 import matplotlib.pyplot as plt
 
+input_values = [number for number in range(1,10)]
 squares= [number ** 2 for number in range(1,10)]
 
 fig, ax = plt.subplots()
-ax.plot(squares, linewidth=3)
+ax.plot(input_values,squares, linewidth=3)
 
 # set chart title and labal axes
 ax.set_title("square numbers", fontsize=24)
